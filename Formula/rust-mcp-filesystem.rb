@@ -1,25 +1,25 @@
 class RustMcpFilesystem < Formula
   desc "Blazing-fast, asynchronous MCP server for seamless filesystem operations."
   homepage "https://github.com/rust-mcp-stack/rust-mcp-filesystem"
-  version "0.4.5"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.4.5/rust-mcp-filesystem-aarch64-apple-darwin.tar.gz"
-      sha256 "b68bb574f388441dd40def767772cf614f675da33e3582a1ab406f2581b4771d"
+      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.5.0/rust-mcp-filesystem-aarch64-apple-darwin.tar.gz"
+      sha256 "5505e19f8b70ed58c7f2c84f5f91e54c5246eb419bdb1c9010eb609f6c547ace"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.4.5/rust-mcp-filesystem-x86_64-apple-darwin.tar.gz"
-      sha256 "866f2e90d190d025ce5863c77c3eff97d7c553fa877bc9d34d7808f61b02ccb8"
+      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.5.0/rust-mcp-filesystem-x86_64-apple-darwin.tar.gz"
+      sha256 "ec07838fc28660ebaa6669c84e28f897281301f88f099ced6b7d93cdd1a4b3ef"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.4.5/rust-mcp-filesystem-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "79f0022e86532b74a6ef02e3b5745d90bc50852dd6d1c47414e0a6a292f6a310"
+      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.5.0/rust-mcp-filesystem-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9f2b775cd13e7d172d0c7d6306fab3d35958462d1e9bb17c6b5c96c3df49eb43"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.4.5/rust-mcp-filesystem-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4c6a7fd06f1e55bd2928610b0b6ecb6e8589ca816fb7ea17b6a2b2f36a30e00c"
+      url "https://github.com/rust-mcp-stack/rust-mcp-filesystem/releases/download/v0.5.0/rust-mcp-filesystem-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cd206c97619187b6736d262490fdfdbf0dd90c13db728db0be5e5ded0768cd65"
     end
   end
   license "MIT"
